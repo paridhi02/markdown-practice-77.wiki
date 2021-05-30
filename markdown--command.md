@@ -8,3 +8,5 @@
 ---|---|---
 |1.| Reetika| yes
 |2.| Simran| no
+
+### Upload an image 
